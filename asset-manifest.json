@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/student-Frontend/static/css/main.434a0466.css",
+    "main.js": "/student-Frontend/static/js/main.b7ae1809.js",
+    "static/js/453.aa58fc2d.chunk.js": "/student-Frontend/static/js/453.aa58fc2d.chunk.js",
+    "index.html": "/student-Frontend/index.html",
+    "main.434a0466.css.map": "/student-Frontend/static/css/main.434a0466.css.map",
+    "main.b7ae1809.js.map": "/student-Frontend/static/js/main.b7ae1809.js.map",
+    "453.aa58fc2d.chunk.js.map": "/student-Frontend/static/js/453.aa58fc2d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.434a0466.css",
+    "static/js/main.b7ae1809.js"
+  ]
+}
