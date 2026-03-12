@@ -1,0 +1,11 @@
+/* ── DeptChip.css ───────────────────────────────────────────── */
+
+.dept-chip {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 20px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
